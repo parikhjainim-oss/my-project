@@ -1,0 +1,12 @@
+packages:
+  - frontend
+  - backend
+  - database
+  - shared
+
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next

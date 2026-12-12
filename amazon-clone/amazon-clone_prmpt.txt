@@ -1,0 +1,548 @@
+PROJECT: BUILD A PROFESSIONAL AMAZON.IN E-COMMERCE CLONE
+
+Act as a world-class senior full-stack developer, UI/UX designer, software architect, and e-commerce specialist.
+
+I want you to build a complete, modern, fully responsive, production-quality e-commerce website inspired by:
+
+Reference website: https://www.amazon.in/
+
+My goal is to recreate the overall Amazon India shopping experience as closely as reasonably possible, including its layout, visual hierarchy, navigation, shopping experience, and functionality.
+
+IMPORTANT:
+
+Build an original implementation. Do not copy Amazon's proprietary source code, logos, or protected assets.
+Use original branding and placeholder product assets where necessary.
+The website should have a very similar overall shopping experience and layout.
+Do not create just a static UI. Build a functional full-stack application.
+Do not leave unfinished buttons, dummy links, or non-functional interactions.
+1. TECHNOLOGY STACK
+
+Use the following technologies:
+
+Frontend:
+
+Next.js with App Router
+React
+TypeScript
+Tailwind CSS
+Lucide React icons
+Framer Motion for subtle animations
+
+Backend:
+
+Next.js API routes / Server Actions
+Node.js
+Prisma ORM
+
+Database:
+
+PostgreSQL
+
+Authentication:
+
+NextAuth/Auth.js
+Email and password authentication
+Google authentication (optional)
+
+Other:
+
+React Hook Form
+Zod validation
+Zustand or Context API for cart state
+Cloudinary for product images (optional)
+Razorpay test integration for Indian payments
+
+Use clean, scalable, reusable architecture.
+
+2. WEBSITE DESIGN AND UI
+
+Create a premium Amazon.in-inspired design.
+
+Main design characteristics:
+
+Dark navy header
+Yellow/orange accent colors
+White backgrounds
+Light gray sections
+Compact navigation
+Product cards with subtle shadows
+Professional typography
+Responsive layouts
+Clean spacing
+Smooth hover effects
+
+The design must look polished on desktop, tablet, and mobile.
+
+3. HEADER AND NAVIGATION
+
+Create a complete multi-level shopping header.
+
+Top header:
+
+Brand logo
+Deliver-to location selector
+Large product search bar
+Search category dropdown
+Search button
+Language selector
+Account and sign-in dropdown
+Returns and orders
+Shopping cart icon with live cart count
+
+Second navigation bar:
+
+All categories menu
+Today's deals
+Customer service
+Best sellers
+New releases
+Electronics
+Fashion
+Home and kitchen
+Mobiles
+
+Features:
+
+Sticky header
+Responsive mobile navigation
+Functional search
+Dropdown menus
+Category navigation
+4. HOMEPAGE
+
+Build a complete e-commerce homepage.
+
+Sections:
+
+Hero promotional banner with carousel.
+Shop by category.
+Best sellers.
+Today's deals.
+Trending products.
+Electronics.
+Mobiles and accessories.
+Fashion and clothing.
+Home and kitchen.
+Beauty and personal care.
+Recommended products.
+Recently viewed products.
+Promotional discount banners.
+Customer benefits section.
+Complete footer.
+
+Create attractive product cards containing:
+
+Product image
+Product name
+Star rating
+Review count
+Current price in INR
+Original price
+Discount percentage
+Delivery information
+Add to Cart button
+Wishlist button
+5. PRODUCT LISTING PAGE
+
+Create a professional category and search results page.
+
+Features:
+
+Product grid
+Sidebar filters
+Price range filter
+Brand filter
+Customer rating filter
+Availability filter
+Discount filter
+Sort by price
+Sort by popularity
+Sort by newest
+Pagination or infinite loading
+
+Filters must actually work.
+
+6. PRODUCT DETAILS PAGE
+
+Create a detailed product page with:
+
+Left side:
+
+Main product image
+Multiple product thumbnails
+Image gallery
+Image zoom
+
+Right side:
+
+Product title
+Star ratings
+Number of reviews
+Product price
+MRP
+Discount percentage
+Available offers
+Product variations
+Delivery location selector
+Stock availability
+Quantity selector
+Add to Cart
+Buy Now
+Add to Wishlist
+
+Below:
+
+Product description
+Technical specifications
+Product highlights
+Customer reviews
+Related products
+Frequently bought together
+7. SHOPPING CART
+
+Build a fully functional shopping cart.
+
+Features:
+
+Add products
+Remove products
+Increase/decrease quantity
+Update prices automatically
+Calculate subtotal
+Calculate discounts
+Calculate delivery charges
+Calculate final total
+Save cart state
+Empty cart screen
+Continue shopping button
+Proceed to checkout
+
+Persist carts for logged-in users in the database.
+
+8. USER AUTHENTICATION
+
+Build complete authentication functionality.
+
+Pages:
+
+Sign in
+Create account
+Forgot password
+Reset password
+User profile
+
+Features:
+
+Secure password hashing
+Form validation
+Session management
+Protected routes
+Login/logout
+User account dashboard
+9. CHECKOUT SYSTEM
+
+Create a multi-step checkout process.
+
+Step 1: Select or add delivery address.
+
+Step 2: Review cart items.
+
+Step 3: Select payment method.
+
+Payment methods:
+
+Cash on Delivery
+UPI
+Credit/Debit Card
+Razorpay test payment integration
+
+Step 4: Order confirmation.
+
+Show:
+
+Order number
+Order summary
+Delivery details
+Payment status
+
+Never store raw card details.
+
+10. USER DASHBOARD
+
+Create an account dashboard with:
+
+My profile
+My orders
+Order tracking
+Saved addresses
+Wishlist
+Recently viewed products
+Payment preferences
+Account settings
+11. ORDER MANAGEMENT
+
+Implement:
+
+Create order
+Order history
+Order details
+Order status
+Cancel order
+Track order
+Order confirmation
+
+Order statuses:
+
+Pending
+Confirmed
+Processing
+Shipped
+Out for delivery
+Delivered
+Cancelled
+12. WISHLIST
+
+Features:
+
+Add/remove products
+Save wishlist
+Move wishlist products to cart
+Persist wishlist for authenticated users
+13. ADMIN DASHBOARD
+
+Build a separate admin panel.
+
+Admin features:
+
+Dashboard:
+
+Total revenue
+Total orders
+Total customers
+Total products
+Recent orders
+Sales overview
+
+Product management:
+
+Add products
+Edit products
+Delete products
+Upload product images
+Manage prices
+Manage stock
+Manage categories
+
+Order management:
+
+View orders
+Update order statuses
+Manage cancellations
+View customer details
+
+Customer management:
+
+View users
+View customer orders
+Manage accounts
+
+Category management:
+
+Create categories
+Edit categories
+Delete categories
+
+Protect all admin routes using role-based authorization.
+
+14. SEARCH FUNCTIONALITY
+
+Implement working search functionality.
+
+Features:
+
+Search products by name
+Search by brand
+Search by category
+Search suggestions
+Recent searches
+Search results page
+No results screen
+15. DATABASE STRUCTURE
+
+Create appropriate Prisma models for:
+
+User
+Account
+Session
+Product
+Category
+ProductImage
+ProductVariant
+Cart
+CartItem
+Order
+OrderItem
+Address
+Payment
+Review
+Wishlist
+WishlistItem
+Coupon
+
+Include proper relationships, indexes, validations, and timestamps.
+
+16. RESPONSIVE DESIGN
+
+Desktop:
+
+Full navigation
+Multi-column product grids
+Sidebar filters
+Large promotional banners
+
+Tablet:
+
+Adaptive navigation
+Responsive product grid
+Optimized spacing
+
+Mobile:
+
+Compact header
+Mobile search
+Bottom navigation
+Responsive product cards
+Mobile-friendly cart
+Mobile checkout
+Touch-friendly buttons
+
+Make every page fully responsive.
+
+17. ANIMATIONS AND INTERACTIONS
+
+Add:
+
+Smooth hover effects
+Product image transitions
+Carousel animations
+Dropdown transitions
+Cart feedback animations
+Loading skeletons
+Toast notifications
+Button loading states
+Smooth page transitions where appropriate
+
+Avoid excessive animations.
+
+18. SEO AND PERFORMANCE
+
+Implement:
+
+SEO-friendly URLs
+Metadata
+Open Graph tags
+Sitemap
+Robots.txt
+Optimized images
+Lazy loading
+Server-side rendering where useful
+Good Core Web Vitals
+Accessible semantic HTML
+19. PROJECT STRUCTURE
+
+Create a clean project architecture with:
+
+/app /components /components/layout /components/home /components/products /components/cart /components/checkout /components/admin /lib /hooks /store /actions /prisma /public /types
+
+Keep components reusable and maintainable.
+
+20. IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Follow these instructions strictly:
+
+First inspect the existing project and understand its structure.
+If the project is empty, initialize it with the required technologies.
+Create a complete implementation plan.
+Build the application in logical stages.
+Implement the shared design system first.
+Build the homepage and navigation.
+Build product listing and product detail pages.
+Implement cart and wishlist.
+Implement authentication.
+Implement checkout and orders.
+Build the admin dashboard.
+Connect the database and backend.
+Test all major user flows.
+Fix TypeScript errors, build errors, and runtime errors.
+Ensure every important button and interaction works.
+
+Do not:
+
+Generate only a homepage.
+Use static screenshots as the website.
+Leave buttons non-functional.
+Create fake checkout success without payment verification.
+Hardcode all product data directly into components.
+Ignore mobile responsiveness.
+Leave TODO comments instead of implementing core functionality.
+21. SAMPLE DATA
+
+Create realistic Indian e-commerce demo data.
+
+Include:
+
+Smartphones
+Laptops
+Headphones
+Smartwatches
+Men's clothing
+Women's clothing
+Shoes
+Home appliances
+Kitchen products
+Beauty products
+Books
+
+Use prices in Indian Rupees (₹).
+
+Add realistic product names, descriptions, ratings, stock, and categories.
+
+22. FINAL QUALITY REQUIREMENTS
+
+The final result must be:
+
+A complete working e-commerce application
+Professional Amazon.in-inspired UI
+Responsive on all screen sizes
+Functional product catalog
+Functional search and filtering
+Working cart and wishlist
+Secure authentication
+Working checkout flow
+Database-connected products and orders
+Functional admin dashboard
+Clean and maintainable code
+No major console errors
+No broken routes
+No unfinished core features
+FINAL INSTRUCTION
+
+Start building the actual project now.
+
+Do not just explain how to build it. Write the code, create the files, install dependencies, configure the database, implement the features, run the application, and test it.
+
+If something requires external credentials, create a clearly documented environment variable and provide a safe development mode.
+
+At the end, provide:
+
+Completed features
+Project folder structure
+Installation instructions
+Environment variables required
+Database setup instructions
+Commands to run the project
+Remaining limitations, if any
+
+Work like a senior engineering team delivering a professional e-commerce product.
+for run the website 
+npm.cmd --prefix "C:\Users\KICT\Desktop\Projects\amazon-clone" run dev 

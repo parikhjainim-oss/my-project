@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Inter', 'Inter Fallback', Arial, system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+
+  --color-nav: var(--nav);
+  --color-nav-2: var(--nav-2);
+  --color-nav-3: var(--nav-3);
+  --color-nav-dark: var(--nav-dark);
+  --color-nav-foreground: var(--nav-foreground);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-buy: var(--buy);
+  --color-buy-hover: var(--buy-hover);
+  --color-search-btn: var(--search-btn);
+  --color-search-btn-hover: var(--search-btn-hover);
+  --color-link: var(--link);
+  --color-link-hover: var(--link-hover);
+  --color-deal: var(--deal);
+  --color-price-red: var(--price-red);
+  --color-success: var(--success);
+  --color-star: var(--star);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  --background: #e3e6e6;
+  --foreground: #0f1111;
+  --card: #ffffff;
+  --card-foreground: #0f1111;
+  --popover: #ffffff;
+  --popover-foreground: #0f1111;
+  --primary: #232f3e;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f2f2;
+  --secondary-foreground: #0f1111;
+  --muted: #f7fafa;
+  --muted-foreground: #565959;
+  --accent: #fef8f2;
+  --accent-foreground: #0f1111;
+  --destructive: #cc0c39;
+  --border: #d5d9d9;
+  --input: #888c8c;
+  --ring: #007185;
+  --radius: 0.5rem;
+
+  --nav: #131921;
+  --nav-2: #232f3e;
+  --nav-3: #37475a;
+  --nav-dark: #131a22;
+  --nav-foreground: #ffffff;
+  --cta: #ffd814;
+  --cta-hover: #f7ca00;
+  --cta-foreground: #0f1111;
+  --buy: #ffa41c;
+  --buy-hover: #fa8900;
+  --search-btn: #febd69;
+  --search-btn-hover: #f3a847;
+  --link: #2162a1;
+  --link-hover: #c7511f;
+  --deal: #cc0c39;
+  --price-red: #b12704;
+  --success: #007600;
+  --star: #de7921;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body {
+    @apply bg-background text-foreground font-sans overflow-x-clip;
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

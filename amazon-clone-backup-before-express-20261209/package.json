@@ -1,0 +1,13 @@
+{
+  "name": "amazon-clone-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "dev": "pnpm --filter @kartly/frontend dev",
+    "dev:frontend": "pnpm --filter @kartly/frontend dev",
+    "build": "pnpm --filter @kartly/frontend build",
+    "typecheck": "pnpm --filter @kartly/frontend typecheck",
+    "seed": "pnpm --filter @kartly/database seed"
+  }
+}
